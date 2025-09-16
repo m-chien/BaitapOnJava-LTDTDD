@@ -1,0 +1,4 @@
+so bao danh: 1
+ten: 
+dia chi: 1
+dien uu tien: 1
